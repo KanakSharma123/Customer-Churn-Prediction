@@ -16,7 +16,7 @@ This project predicts whether a customer is likely to churn (leave a service) us
 
 ## Dataset
 
-* [Telco Customer Churn Dataset (Kaggle)]https://www.kaggle.com/code/basmalaawad/telco-customer-churn-dataset/input
+* [Telco Customer Churn Dataset (Kaggle)](https://www.kaggle.com/code/basmalaawad/telco-customer-churn-dataset/input)
 * Contains customer demographics, account details, and service usage information
 
 ---
